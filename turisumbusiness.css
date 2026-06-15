@@ -1,0 +1,347 @@
+.logo{
+    background-image: url(ict-logo-1.svg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 303px;
+    height: 100px;
+    display: block;
+    background-color: transparent;
+    
+}
+body{
+    background-color: #008b8c;
+    font-family: Arial, sans-serif;
+    
+}
+.navbar{
+    background-color: #008b8c;
+    overflow: hidden;
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    
+    justify-content: center;
+    padding-top: 10px;
+}
+
+.box{
+    background-color: #666677;
+    border-radius: 50px;
+  
+    width: auto;
+    border: 2px solid #ccc;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0px 35px;
+    margin: 7px;
+    
+  
+
+}
+
+
+.information{
+    background-color:transparent;
+    
+    width: auto;
+    display: flex;
+
+    
+  
+    
+}
+.social-icon a {
+    
+            /* text color */
+  background: white;        /* background color */
+  padding: 10px 15px;
+  margin-bottom: 5px;
+  display: inline-block;
+  border-radius: 50px;
+  justify-content: center;
+  align-items: center;
+  height: 20px;
+  width: 20px;
+}
+
+.socialmedia{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px 10px;
+
+
+}
+
+.socialmedia:img{
+   background-size: cover;
+}
+
+.box1{
+    background-color: #f77b94;
+    height: 57.63px;
+    width: 482.5px;
+    display: flex;
+
+}
+.box2{
+    background-color: #273d71;
+}
+.box3{
+    background-color: #273d71;
+}
+.box4{
+    background-color: #273d71;
+}
+
+h2{
+    font: 18px Arial, sans-serif;
+}
+
+i{
+  
+    height: 20px;
+    width: 20px;
+    
+    
+}
+.add-icon i{
+    font-size: 24px;
+    height: 57.63px;
+    width: 128.42px;
+  
+    align-items: center;
+    justify-content: center;
+    display: inline;
+    padding: 10px;
+}
+
+/* COURSE SECTION */
+.course-section{
+    width:95%;
+    margin:40px auto;
+    background:#f2f2f2;
+
+    display:flex;
+    align-items:center;
+}
+
+/* LEFT SIDE */
+.image-side{
+    width:50%;
+    position:relative;
+}
+
+.main-image{
+    width:100%;
+    height:650px;
+    object-fit:cover;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/* SMALL IMAGES */
+.small-images{
+    position:absolute;
+
+    bottom:20px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+    gap:10px;
+}
+
+.small-images img{
+    width:90px;
+    height:90px;
+
+    object-fit:cover;
+
+    border:4px solid white;
+
+    cursor: zoom-in;
+    background-color: transparent;
+}
+
+/* RIGHT SIDE */
+.text-side{
+    width:50%;
+    padding:60px;
+}
+
+.text-side h1{
+    font-size:70px;
+    color:#2c2c5a;
+}
+
+.text-side p{
+    font-size:20px;
+    line-height:1.8;
+    margin-top:20px;
+}
+
+/* LINE */
+.line{
+    width:70px;
+    height:4px;
+    background:#20c5c7;
+    margin-top:40px;
+} 
+
+.small-images img.active{
+
+    width:100px;
+    height:100px;
+
+    opacity:1;
+
+    border:4px solid hotpink;
+
+    transform:translateY(-10px);
+}
+
+/* HOVER EFFECT */
+.small-images img:hover{
+    transform:scale(1.1);
+}
+
+
+
+
+.footer i{
+    font-size: 24px;
+    height: 57.63px;
+    width: 128.42px;
+  
+    align-items: center;
+    justify-content: center;
+    display: inline;
+    padding: 10px;
+   
+}
+.footer{
+   
+    display: flex;
+  
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer i{
+    height: 80px;
+    width: 80px;
+}
+i.fa-solid.fa-file{
+    align-items: center;
+    justify-content: center;
+}
+
+tr{
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+}
+table{
+  width: 80%;           /* Table lai screen ko baki thau chodna euta width dine */
+  max-width: 1000px;    /* Thulo screen ma dherai thulo nadekhios vanna ko lagi */
+  margin-left: auto;    /* Left side bata auto dhakल्ने */
+  margin-right: auto;   /* Right side bata auto dhakल्ने */
+  border-collapse: collapse;
+  margin-top: auto;
+  margin-bottom: auto;
+  
+}
+th{
+    background-color: white;
+    padding: 16px 12px;
+}
+td{
+    padding: 16px 12px;
+}
+
+table, th, td{
+    border: 2px solid black;
+    border-collapse: collapse;
+    text-align: center;
+    justify-content: center;
+    padding: 16px 12px;
+}
+
+tr{
+    text-align: center;
+    padding-right:30px;
+
+}
+ol{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.inform{
+    display: flex;
+    
+  
+  
+    
+ 
+    align-items: center;
+    background-color: #376A6B;
+    justify-content: space-evenly;
+
+
+}
+li:hover{
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+.inform h1:hover{
+    color: white;
+}
+
+.copyright{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 50px;
+    background-color: #28b9b3;
+    height: 50px;
+    width: 80%;
+    
+}
+.copyright a{
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1rem;
+
+}
+
+.inform ul li{
+    width: calc(100%/2 -20px);
+    
+}
+
+span{
+    color: white;
+    font-size: larger;
+    background-color: transparent;
+    padding: 8px 15px;
+    text-align: center;
+    justify-content: center;
+    
+}
+
+
+.futter{
+   
+    color: white;
+    text-align: center;
+    height: 100px;
+    padding: 0.5rem;
+  
+  
+    }
+
